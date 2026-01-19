@@ -1,0 +1,5 @@
+@Talabat_HostAddress = http://localhost:5144
+
+GET {{Talabat_HostAddress}}/weatherforecast/
+Accept: application/json
+
